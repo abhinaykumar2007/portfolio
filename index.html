@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abhinay kumar | Software Developer Portfolio</title>
-    <!-- Link to your external CSS file -->
+    <title>Abhinay Kumar | Software Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,7 +11,7 @@
     <!-- Navigation Header -->
     <header>
         <nav>
-            <h1>Abhinay kumar</h1>
+            <h1>Abhinay Kumar</h1>
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -20,13 +19,14 @@
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
+            <button id="theme-toggle">🌙 Dark</button>
         </nav>
     </header>
 
     <main>
         <!-- Hero / Intro Section -->
         <section id="hero">
-            <h2>Hi, I'm Abhinay kumar</h2>
+            <h2>Hi, I'm Abhinay Kumar</h2>
             <p>Computer Science Engineering Student | Aspiring Software Developer</p>
             <a href="#projects">View My Work</a>
             <a href="resume.pdf" download>Download Resume</a>
@@ -34,9 +34,9 @@
 
         <!-- About Section -->
         <section id="about">
-            <h2>About me</h2>
+            <h2>About Me</h2>
             <p>
-                I am a final-year CSE student passionate about problem-solving, data structures, 
+                I am a CSE student passionate about problem-solving, data structures, 
                 and building clean web applications. Currently looking for software engineering 
                 internship and placement opportunities.
             </p>
@@ -44,7 +44,7 @@
 
         <!-- Technical Skills Section -->
         <section id="skills">
-            <h2>Technical skills</h2>
+            <h2>Technical Skills</h2>
             <ul>
                 <li><strong>Languages:</strong> Python, C, HTML, CSS, JavaScript</li>
                 <li><strong>Core Concepts:</strong> Data Structures & Algorithms, OOPs</li>
@@ -58,10 +58,10 @@
 
             <article>
                 <h3>1. Personal Portfolio Website</h3>
-                <p>A responsive website built from scratch using semantic HTML and CSS to showcase my resume and coding projects.</p>
+                <p>A responsive website built from scratch using semantic HTML, CSS, and JavaScript (with Dark Mode) to showcase my resume and coding projects.</p>
                 <p>
                     <a href="https://github.com" target="_blank">GitHub Code</a> | 
-                    <a href="#" target="_blank">Live Demo</a>
+                    <a href="https://github.io" target="_blank">Live Demo</a>
                 </p>
             </article>
 
@@ -78,7 +78,7 @@
         <section id="education">
             <h2>Education</h2>
             <p><strong>B.Tech in Computer Science and Engineering</strong></p>
-            <p>Meerut Institution of Engineering and Technology | Expected Graduation: 2027</p>
+            <p>Meerut Institute of Engineering and Technology (MIET) | CGPA: 9.3</p>
         </section>
 
         <!-- Contact Section -->
@@ -94,8 +94,23 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Abhinay kumar. Built with HTML & CSS.</p>
+        <p>&copy; 2026 Abhinay Kumar. Built with HTML, CSS & JavaScript.</p>
     </footer>
+
+    <!-- Dark Mode JavaScript -->
+    <script>
+        const toggleBtn = document.getElementById("theme-toggle");
+
+        toggleBtn.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                toggleBtn.textContent = "☀️ Light";
+            } else {
+                toggleBtn.textContent = "🌙 Dark";
+            }
+        });
+    </script>
 
 </body>
 </html>
